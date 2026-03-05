@@ -1,18 +1,18 @@
 all the actions that you might want to use!
 
-## FORCES AND IMPULSES
+# FORCES AND IMPULSES
 
-# Impulse
+## Impulse
 
-# Impulse At Point
+## Impulse At Point
 
-# Force (Physics)
+## Force (Physics)
 
-# Linear Force
+## Linear Force
 
 
-## Positions
+# Positions
 
-# Positioning an object relative to the camera Pos and Angle
+## Positioning an object relative to the camera Pos and Angle
 put object in front of the camera you can tweak parameters such as both vertical and horizontal offsets to make it more customizable or for animation.
 it already has lerp (if 0 it will be disabled)
