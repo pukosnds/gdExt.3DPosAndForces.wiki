@@ -1,6 +1,9 @@
 
 **Everything you need to know about how the FP3D actions work.**
 
+> [!IMPORTANT]
+> Objects Actions and Conditions for this documentation will not take into account the first object (like Is Looking Conditions or Objects Parenting Actions). so you probably will see only the second object.
+
 ---
 
 # FORCES AND IMPULSES
@@ -85,7 +88,7 @@
 | Force | Speed magnitude to set or add to velocity. |
 | Angle | Horizontal 2D direction (Yaw). |
 | Rotation | Vertical 3D direction (Pitch). |
-| Mode | **Additive** (adds to current speed) or **Non-Additive** (overrides speed). |
+| Additive | **Additive** (adds to current speed) choose between yes and no to activate/deactivate. |
 
 ---
 
