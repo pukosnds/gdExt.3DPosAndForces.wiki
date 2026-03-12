@@ -95,7 +95,7 @@
 # PARENTING
 
 >[!NOTE]
-> You want to use parenting constantly every frame while condition is true. If you do prefer you can use the FPSParenting with FPSAnimation behaviors, check the behaviors section to know in details how they work.
+> You normally would want to use parenting constantly every frame while condition is true. If you do prefer you can use the FPSParenting with FPSAnimation behaviors, check the behaviors section to know in details how they work.
 
 ## Positioning an object relative to the camera Pos and Angle
 | Parameter | Usage |
