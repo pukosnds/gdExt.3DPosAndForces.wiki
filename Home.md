@@ -4,7 +4,7 @@ An extension for the GDevelop engine that adds bunch of features for 3D enviorme
 what you will see here is 
 
 ## Documentation
-### Actions
+### [Actions](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/ACTIONS)
 ### Conditions
 ### Expressions
 
