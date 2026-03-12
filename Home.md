@@ -1,4 +1,4 @@
-# WELCOME TO FORCES&POSITIONS3D (FP3D) 
+# WELCOME TO FORCES & POSITIONS 3D (FP3D) 
 An extension for the GDevelop engine that adds bunch of features for 3D enviorment. it helps you develop simple and complex movements and its pretty modular for your scope, rather its an simple puzzle game or an movement shooter. It doesn't matter! this extension was made for you either way!
 
 what you will see here is 
@@ -15,3 +15,11 @@ what you will see here is
 ## Demos
 > [!WARNING]
 > Documentation still on WIP
+
+---
+
+## Community & Support
+Found a bug or have an suggestion? 
+- [Open an Issue](https://github.com/pukosnds/gdExt.3DPosAndForces/issues)
+Have an project that you think would be an good (or better) example?
+- [Do an PullRequest]
