@@ -22,4 +22,4 @@ what you will see here is
 Found a bug or have an suggestion? 
 - [Open an Issue](https://github.com/pukosnds/gdExt.3DPosAndForces/issues)
 Have an project that you think would be an good (or better) example?
-- [Do an PullRequest]
+- [Do an PullRequest](https://github.com/pukosnds/gdExt.3DPosAndForces?tab=readme-ov-file#i-want-to-contribute-how-i-do-that)
