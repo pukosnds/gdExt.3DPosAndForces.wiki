@@ -10,7 +10,6 @@ Checks if a specific object is within the camera's field of view.
 | Parameter | Usage |
 | :--- | :--- |
 | **Object** | The target object to check. |
-| **Object3D** | The 3D Behavior of the object. |
 | **Field of View** | The detection angle. Use **5** for precision (sniping) or **45-60** for general screen detection. |
 
 ---
@@ -21,7 +20,6 @@ A more forgiving version of the vision check that considers the object's physica
 | Parameter | Usage |
 | :--- | :--- |
 | **Object** | The target object to check. |
-| **Object3D** | The 3D Behavior of the object. |
 | **Radius** | The size of the detection sphere around the target. |
 
 > [!TIP]
@@ -46,10 +44,7 @@ Checks if Object A is facing Object B.
 
 | Parameter | Usage |
 | :--- | :--- |
-| **Object A** | The "Looker" (e.g., a Guard). |
-| **Object3D A** | 3D Behavior of Object A. |
-| **Object B** | The Target (e.g., the Player). |
-| **Object3D B** | 3D Behavior of Object B. |
+| **Object** | The Target (e.g., the Player). |
 
 > [!TIP]
 | Perfect for Stealth AI to determine if a guard "sees" the player or if an NPC is facing the character they are talking to.
@@ -61,8 +56,6 @@ Detects the relative angle of the camera compared to an object's orientation.
 
 | Parameter | Usage |
 | :--- | :--- |
-| **Object** | The 3D Object to check. |
-| **Object3D** | The 3D Behavior of the object. |
 | **Side** | Choose the face to check (**Front, Back, Left, Right, Up, Down**). |
 | **ZToleration** | The vertical threshold for "Up" and "Down" detection. |
 | **Precision** | **4** for basic sides, **8** for diagonals. |
@@ -75,23 +68,7 @@ Detects the relative angle of the camera compared to an object's orientation.
 ## Pick the object nearest to the camera center
 Filters the object list to only the one closest to the middle of the screen.
 
-| Parameter | Usage |
-| :--- | :--- |
-| **Object** | The group or object type to filter. |
-| **Object3D** | The 3D Behavior. |
-
 > [!TIP]
 | The best way to handle **Object Interaction**. Use this with a "Key Pressed" event to ensure the player interacts with the item they are actually looking at.
 
 ---
-
-## Is Object behind the Camera
-Checks if an object is outside the camera's view frustum on the back side.
-
-| Parameter | Usage |
-| :--- | :--- |
-| **Object** | The object to check. |
-| **Object3D** | The 3D Behavior. |
-
-> [!TIP]
-| Excellent for performance optimization. Use this to pause complex logic or hide sub-objects when the player isn't looking at them.
