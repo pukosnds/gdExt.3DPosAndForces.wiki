@@ -9,6 +9,7 @@ what you will see here is
 | --- | --- |
 | [Forces and Impulses](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/ACTIONS#forces-and-impulses) | Actions that applies forces into 3D Objects. |
 | [Parenting](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/ACTIONS#parenting) | Section about parenting actions(Positionate objects around anothers or in front of camera). |
+| [Position](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/ACTIONS#positions) | Section for actions the changes, compare or translates positions.|
 
 ### [Conditions](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/CONDITIONS)
 ### Expressions
