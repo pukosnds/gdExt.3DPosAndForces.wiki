@@ -5,7 +5,7 @@ what you will see here is
 
 ## Documentation
 ### [Actions](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/ACTIONS)
-### Conditions
+### [Conditions](https://github.com/pukosnds/gdExt.3DPosAndForces/wiki/CONDITIONS)
 ### Expressions
 
 ## Tutorials
