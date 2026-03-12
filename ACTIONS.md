@@ -122,6 +122,13 @@
 | Distance | Forward offset from the target. |
 | Point | Anchor selection: **"Center"** or **"Origin"**. |
 
+---
+
+# POSITIONS
+General actions for positions.
+> [!NOTE]
+> You normally would want to use some of these constantly, every frame while true.
+
 ## Copy position of an object
 | Parameter | Usage |
 | --- | --- |
@@ -137,3 +144,21 @@
 
 > [!TIP]
 > This prevents the camera from clipping into walls in Third Person setups.
+
+## Overlay Object 
+Projects a 2D object (like a UI Icon or Nameplate) onto a 3D coordinate, automatically handling screen projection and scaling based on distance.
+
+| Parameter | Usage |
+| :--- | :--- |
+| **Object** | The 2D object to be projected (e.g., an HP bar or Icon). |
+| **Position X / Y / Z** | The 3D world coordinates where the object should "float". |
+| **Offsets (X/Y/Z)** | Fine-tuning the projection point relative to the target coordinates. |
+| **Change Scale?** | **Yes/No** - If enabled, the object gets smaller as it gets farther away. |
+| **Invert Scale?** | **Yes/No** - Flips the scaling logic (useful for inverted UI effects). |
+| **Scale Offset** | Adds/Subtracts a value to the final scale (e.g., `+0.2` or `-0.2`). |
+| **Hide if off-screen?** | **Yes/No** - Automatically hides the object if it's behind the camera or out of bounds. |
+
+> [!TIP]
+> **The Ultimate UI Tool:** Use this to create **"World-Space UI"**. It is perfect for floating health bars, quest markers, or "Press E to Interact" prompts that need to follow a 3D target while remaining on the 2D interface layer. For an more specific behavior, you can use the expression.
+
+---
