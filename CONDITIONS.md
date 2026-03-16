@@ -33,7 +33,7 @@ Checks if the camera is pointing at a specific set of 3D coordinates.
 | **Position X / Y / Z** | The target 3D world coordinates. |
 
 > [!TIP]
-| Use this to trigger environmental events (like a jump scare) when the player looks at a specific corner of a room, even if there is no object there.
+> Use this to trigger environmental events (like a jump scare) when the player looks at a specific corner of a room, even if there is no object there.
 
 ---
 
@@ -45,7 +45,7 @@ Checks if Object A is facing Object B.
 | **Object** | The Target (e.g., the Player). |
 
 > [!TIP]
-| Perfect for Stealth AI to determine if a guard "sees" the player or if an NPC is facing the character they are talking to.
+> Perfect for Stealth AI to determine if a guard "sees" the player or if an NPC is facing the character they are talking to.
 
 ---
 
@@ -59,7 +59,7 @@ Detects the relative angle of the camera compared to an object's orientation.
 | **Precision** | **4** for basic sides, **8** for diagonals. |
 
 > [!TIP]
-| This is the "Secret Sauce" for **2.5D Billboarding**. Use it to change the animation frame of a 2D sprite based on the camera's perspective.
+> This is the "Secret Sauce" for **2.5D Billboarding**. Use it to change the animation frame of a 2D sprite based on the camera's perspective.
 
 ---
 
@@ -67,6 +67,6 @@ Detects the relative angle of the camera compared to an object's orientation.
 Filters the object list to only the one closest to the middle of the screen.
 
 > [!TIP]
-| The best way to handle **Object Interaction**. Use this with a "Key Pressed" event to ensure the player interacts with the item they are actually looking at.
+> The best way to handle **Object Interaction**. Use this with a "Key Pressed" event to ensure the player interacts with the item they are actually looking at.
 
 ---
