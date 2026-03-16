@@ -1,6 +1,4 @@
 Section explaining how the extension's conditions works.
-> [!NOTE]
-> Objects Actions and Conditions for this documentation will not take into account the first object (like Is Looking Conditions or Objects Parenting Actions).
 
 ---
 
